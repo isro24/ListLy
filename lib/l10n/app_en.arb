@@ -1,0 +1,229 @@
+{
+    "@@locale": "en",
+
+    "settingsTitle": "Settings",
+    "settingsSectionDisplay": "Display",
+    "settingsDarkMode": "Dark Mode",
+    "settingsLanguage": "Language",
+    "settingsComingSoon": "Coming Soon",
+
+
+    "settingsDeleteAllData": "Delete All Data",
+    "settingsDeleteAllDataSubtitle": "Permanently delete all item data",
+    "settingsSectionSecurity": "Security",
+    "settingsAppLock": "App Lock",
+    "settingsAppLockSubtitle": "Add extra security to the app",
+    "settingsPrivacy": "Privacy",
+    "settingsPrivacySubtitle": "Manage sensitive 18+ content",
+    "settingsSectionAbout": "About App",
+    "settingsVersion": "Version",
+    "settingsSelectLanguage": "Select Language",
+
+    "settingsSectionData": "Backup & Data",
+    "settingsBackupData": "Backup Data",
+    "settingsBackupDataSubtitle": "Save all your data to a file for later restoration",
+    "settingsRestoreData": "Restore Data",
+    "settingsRestoreDataSubtitle": "Load data from a backup file",
+    "settingsExportData": "Export Report",
+    "settingsExportDataSubtitle": "Create a PDF document of your data",
+
+
+    "restoreDialogTitle": "Select Restore Method",
+    "restoreOptionWipeTitle": "Replace All",
+    "restoreOptionWipeSubtitle": "Delete all current data and replace it with data from the file.",
+    "restoreOptionMergeOverwriteTitle": "Merge & Overwrite",
+    "restoreOptionMergeOverwriteSubtitle": "Add new data and update existing data from the file.",
+    "restoreOptionMergeSkipTitle": "Merge & Skip",
+    "restoreOptionMergeSkipSubtitle": "Only add new data, keep existing data unchanged.",
+
+
+
+    "snackbarBackupSuccess": "Data backed up successfully!",
+    "snackbarBackupFailed": "Failed to back up data.",
+    "snackbarRestoreSuccess": "Data restored successfully!",
+    "snackbarRestoreFailed": "Failed to restore data or file is invalid.",
+    "snackbarExportPdfSuccess": "PDF exported successfully!",
+    "snackbarExportPdfFailed": "Failed to export PDF.",
+    "snackbarDeleteSuccess": "All item data has been deleted.",
+    "snackbarAppLockDeactivated": "App Lock Deactivated",
+    "snackbarCountDeleteSuccess": "All item data has been deleted.",
+    "snackbarSingleDeleteSuccess": "Item has been deleted.",
+
+    "confirmBackupMessage": "This will create a JSON backup file of all your data. Continue?",
+    "confirmExportMessage": "This will create a PDF report of all your data and may take some time. Continue?",
+
+
+    "statsTitle": "Statistics",
+    "statsNoData": "No data available yet",
+    "addItemHint": "Add an item to see statistics",
+    "statsSummaryTotal": "Total",
+    "statsChartDistributionByType": "Distribution by Type",
+    "statsChartDistributionByStatus": "Status Distribution",
+    "statsChartRecentItems": "Recent Items",
+    "statsItemCardTypePrefix": "Type: {typeName}",
+
+
+    "homePage": "Home",
+    "homeAppBarItemsSelected": "{count} items selected",
+    "homeSearchHint": "Search by title...",
+    "homeDialogEditProgressTitle": "Edit Progress: {title}",
+    "homeDialogEditProgressLabel": "Last Progress",
+    "homeDialogEditProgressHint": "Example: 120",
+    "homeFilterTitle": "Filters",
+    "homeFilterApply": "Apply Filters",
+    "homeFilterSort": "Sort",
+    "homeFilterReset": "Reset Filters",
+    "homeEmptyListTitle": "No items yet",
+    "homeEmptyListSubtitle": "Add an item by pressing the + button",
+    "homeItemCardLastProgress": "Last {progressType}: {progressValue}",
+    "homeItemCardRatingSuffix": "/10",
+
+
+
+    "formUpdateItemTitle": "Edit Item",
+    "formAddItemTitle": "Add Item",
+    "formUpdating": "Updating...",
+    "formSaving": "Saving...",
+    "formSuccessUpdate": "Data updated successfully",
+    "formSuccessSave": "Data saved successfully",
+    "formErrorUpdate": "Failed to update. Please check all required fields.",
+    "formErrorSave": "Failed to save. Please check all required fields.",
+    "formSectionBasic": "Basic Info",
+    "formSectionDetails": "Details",
+    "formSectionProgressRating": "Progress & Rating",
+    "formSectionAdditional": "Additional Info",
+    "formFieldSelectGenreTitle": "Select Genre",
+    "formValidatorMinOneGenre": "Must select at least one genre",
+    "formFieldReleaseDay": "Release Day",
+    "formFieldProgress": "Progress",
+    "formFieldCount": "Count",
+    "formSectionImages": "Images",
+    "formFieldCoverImage": "Cover Image",
+    "formFieldCoverImageHint": "Select Cover Image",
+    "formFieldBannerImage": "Banner Image",
+    "formFieldBannerImageHint": "Select Banner Image",
+    "formRatingSuffix": " / 10",
+
+    "formFieldRequired": "{field} is required",
+    "formFieldSelectType": "Please select type",
+
+    "replaceDataTitle": "Replace data?",
+    "replaceDataContent": "Do you want to replace existing fields with data from the internet?",
+    
+    "duplicateItemError": "An item with the same title and type already exists!",
+
+    "progressUpdated": "Progress updated successfully",
+    "progressFailed": "Failed to update progress",
+
+
+    "detailRatingLabel": "Rating: {ratingValue}/10",
+    "detailSectionInfo": "Information",
+    "detailCreatedOn": "Created on",
+    "detailUpdatedOn": "Updated on",
+
+    "globalSearch": "Search",
+    "detailSource": "Source",
+
+
+    "pinLockTitle": "Enter Your PIN",
+    "pinLockIncorrect": "Incorrect PIN.",
+    "pinSetupCreate": "Create New PIN",
+    "pinSetupConfirm": "Confirm PIN",
+    "pinSetupSuccess": "App Lock Enabled",
+    "pinSetupMismatch": "PIN does not match! Try again.",
+
+
+    
+    "confirmDeleteTitle": "Confirm Delete Data",
+    "confirmDeleteMessage": "Are you sure you want to delete all item data?",
+    "confirmDeleteWrongPin": "Incorrect PIN.",
+
+    "pinSetupTitle": "Create PIN",
+    "pinSetupConfirmTitle": "Confirm PIN",
+    "pinSetupConfirmHint": "Confirm PIN",
+    "pinSetupMismatch": "PIN does not match.",
+
+    "pinInputTitle": "Enter PIN",
+    "pinInputConfirm": "Proceed",
+    "pinInputWrong": "Incorrect PIN.",
+
+    "privacyAdultContentTitle": "Adult Content",
+    "privacyAdultContentSubtitle": "Protect from adult content",
+    "privacyAdultContentSwitch": "Hide Adult Content",
+
+
+    "confirmDeleteSelectedItems": "Are you sure you want to delete {count} selected item(s)?",
+    "confirmDeleteSingleItem": "Are you sure you want to delete \"{item}\"?",
+
+    "formAnilistNotFound": "Could not find any matching results",
+
+    "globalMonthJan": "Jan",
+    "globalMonthFeb": "Feb",
+    "globalMonthMar": "Mar",
+    "globalMonthApr": "Apr",
+    "globalMonthMay": "May",
+    "globalMonthJun": "Jun",
+    "globalMonthJul": "Jul",
+    "globalMonthAug": "Aug",
+    "globalMonthSep": "Sep",
+    "globalMonthOct": "Oct",
+    "globalMonthNov": "Nov",
+    "globalMonthDec": "Dec",
+    "globalDayMonday": "Monday",
+    "globalDayTuesday": "Tuesday",
+    "globalDayWednesday": "Wednesday",
+    "globalDayThursday": "Thursday",
+    "globalDayFriday": "Friday",
+    "globalDaySaturday": "Saturday",
+    "globalDaySunday": "Sunday",
+    "globalProgressTypeChapter": "Chapter",
+    "globalProgressTypeEpisode": "Episode",
+    "globalCancel": "Cancel",
+    "globalContinue": "Continue",
+    "globalSave": "Save",
+    "globalEdit": "Edit",
+    "globalStatus": "Status",
+    "globalType": "Type",
+    "globalGenre": "Genre",
+    "globalTitle": "Title",
+    "globalDescription": "Description",
+    "globalNotes": "Notes",
+    "globalRating": "Rating",
+    "globalDelete": "Delete",
+    "globalClose": "Close",
+    "globalPin": "PIN",
+
+    "globalPinned": "Pin",
+    "globalUnpin": "Unpin",
+
+    "globalNone": "None",
+
+
+    "homeFilterSortUpdatedLatest": "Latest Updated",
+    "homeFilterSortUpdatedOldest": "Oldest Updated",
+    "homeFilterSortTitleAtoZ": "Title (A-Z)",
+    "homeFilterSortTitleZtoA": "Title (Z-A)",
+    "homeFilterSortRatingHighest": "Rating (Highest)",
+    "homeFilterSortRatingLowest": "Rating (Lowest)",
+    "homeFilterSortProgressMost": "Progress (Most)",
+    "homeFilterSortProgressLeast": "Progress (Least)",
+    "homeFilterSortReleaseDateNewest": "Release Date (Newest)",
+    "homeFilterSortReleaseDateOldest": "Release Date (Oldest)",
+
+
+    "statusOriginalOngoing": "Ongoing",
+    "statusOriginalFinished": "Finished",
+    "statusOriginalUpcoming": "Upcoming",
+
+    "statusUserPlanToWatch": "Plan to Watch",
+    "statusUserWatching": "Watching",
+    "statusUserPlanToRead": "Plan to Read",
+    "statusUserReading": "Reading",
+    "statusUserOnHold": "On Hold",
+    "statusUserDropped": "Dropped",
+    "statusUserPlan": "Watching / Reading ",
+    "statusUserCompleted": "Completed",
+
+    "statusOriginal": "Original Status",
+    "statusUser": "My Status"
+}
